@@ -49,4 +49,4 @@ All notable changes to this library are documented here, newest first.
 
 ## 1.6.1
 
-Final 1.x release. See the [[GitHub Releases page](https://github.com/friend-to-net-web-developers/micro-utilities/releases)](https://github.com/friend-to-net-web-developers/micro-utilities/releases) for 1.x history.
+Final 1.x release. See the [GitHub Releases page](https://github.com/friend-to-net-web-developers/micro-utilities/releases) for 1.x history.
