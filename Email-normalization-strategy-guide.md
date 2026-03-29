@@ -104,7 +104,7 @@ RFC 5321 technically defines local parts as case-sensitive, meaning `User@exampl
 | Yahoo | ✓ | ✓ | ✓ | ✗ |
 | Generic SMTP | ✓ | ✓ | ✗ | ✗ |
 
-> **Note:** Provider behaviour can change. This table reflects known behaviour as of early 2026. If you discover a discrepancy, please [[open a Discussion](https://github.com/friend-to-net-web-developers/micro-utilities/discussions)](https://github.com/friend-to-net-web-developers/micro-utilities/discussions).
+> **Note:** Provider behaviour can change. This table reflects known behaviour as of early 2026. If you discover a discrepancy, please [open a Discussion](https://github.com/friend-to-net-web-developers/micro-utilities/discussions)].
 
 ---
 
