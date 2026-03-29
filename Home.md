@@ -6,16 +6,16 @@ This wiki covers topics that go beyond what belongs in the README — deeper gui
 
 ## Pages
 
-- **[[Email Normalization Strategy Guide](https://claude.ai/chat/Email-Normalization-Strategy-Guide)](Email-Normalization-Strategy-Guide)** — Which normalization strategy flags to use for which email providers, and why.
-- **[[Extending the Homoglyph Table](https://claude.ai/chat/Extending-the-Homoglyph-Table)](Extending-the-Homoglyph-Table)** — How to contribute new homoglyph entries and what the contribution criteria are.
-- **[[Changelog](https://claude.ai/chat/Changelog)](Changelog)** — Full version history.
+- **[Email Normalization Strategy Guide](https://github.com/friend-to-net-web-developers/micro-utilities/wiki/Email-normalization-strategy-guide)** — Which normalization strategy flags to use for which email providers, and why.
+- **[Extending the Homoglyph Table](https://github.com/friend-to-net-web-developers/micro-utilities/wiki/Extending-the-homoglyph-table)** — How to contribute new homoglyph entries and what the contribution criteria are.
+- **[Changelog](https://github.com/friend-to-net-web-developers/micro-utilities/wiki/Changelog)** — Full version history.
 
 ## Quick Links
 
-- [[NuGet Package](https://www.nuget.org/packages/FriendToNetWebDevelopers.MicroUtilities)](https://www.nuget.org/packages/FriendToNetWebDevelopers.MicroUtilities)
-- [[README](https://github.com/friend-to-net-web-developers/micro-utilities/blob/main/README.md)](https://github.com/friend-to-net-web-developers/micro-utilities/blob/main/README.md)
-- [[Issue Tracker](https://github.com/friend-to-net-web-developers/micro-utilities/issues)](https://github.com/friend-to-net-web-developers/micro-utilities/issues)
-- [[Discussions](https://github.com/friend-to-net-web-developers/micro-utilities/discussions)](https://github.com/friend-to-net-web-developers/micro-utilities/discussions)
+- [NuGet Package](https://www.nuget.org/packages/FriendToNetWebDevelopers.MicroUtilities)
+- [README](https://github.com/friend-to-net-web-developers/micro-utilities/blob/main/README.md)
+- [Issue Tracker](https://github.com/friend-to-net-web-developers/micro-utilities/issues)
+- [Discussions](https://github.com/friend-to-net-web-developers/micro-utilities/discussions)
 
 ## Requirements
 
